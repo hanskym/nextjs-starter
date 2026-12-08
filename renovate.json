@@ -6,10 +6,10 @@
   "schedule": ["before 8am on the first day of the month"],
   "minimumReleaseAge": "2 days",
   "major": {
-    "enabled": true,
-    "separateMajorMinor": true,
-    "separateMultipleMajor": true
+    "enabled": true
   },
+  "separateMajorMinor": true,
+  "separateMultipleMajor": true,
   "rangeStrategy": "bump",
   "updatePinnedDependencies": false,
   "ignoreDeps": ["node"],
